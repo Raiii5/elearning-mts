@@ -1,0 +1,120 @@
+/* --- 1. Dasar & Reset --- */
+.login-page {
+    /* Pastikan komponen mencakup seluruh viewport */
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    
+    /* GANTI DENGAN URL GAMBAR SEKOLAH ASLI ANDA */
+    background-image: url('/Background Sekolah.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+}
+
+/* --- 2. Overlay Background (Transparansi) --- */
+.background-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Hijau Transparan */
+    background-color: rgba(20, 109, 52, 0.69);
+    /* Efek blur pada background di belakang overlay */
+    backdrop-filter: blur(0px); 
+    z-index: 1;
+}
+
+/* --- 3. Login Container --- */
+.login-container {
+    /* Putih semi-transparan untuk kotak login */
+    background-color: rgba(255, 255, 255, 0.9); 
+    padding: 30px 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 380px; 
+    max-width: 90%; 
+    z-index: 2; /* Pastikan form di atas overlay */
+    position: relative; 
+}
+
+/* --- 4. Logo & Judul Aplikasi --- */
+.logo-wrapper {
+    margin-bottom: 15px;
+}
+
+.app-logo {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto;
+    display: block;
+}
+
+.app-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #2e8b57; /* Hijau tua */
+    margin: 0 0 5px 0;
+}
+
+.tagline {
+    font-size: 14px;
+    color: #555;
+    margin: 0 0 25px 0;
+}
+
+/* --- 5. Form Input --- */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.input-group {
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.input-group input {
+    width: calc(100% - 20px);
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+    background-color: #f0f0f0; 
+}
+
+.input-group input::placeholder {
+    color: #aaa;
+}
+
+/* --- 6. Tombol Login --- */
+.login-button {
+    background-color: #2ecc71; /* Hijau cerah */
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.login-button:hover {
+    background-color: #27ae60;
+}

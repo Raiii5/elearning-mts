@@ -1,0 +1,59 @@
+.class-selection-page { 
+    font-family: Arial, sans-serif; 
+    min-height: 100vh; 
+    background-color: #e6e6e6; 
+    color: #333; 
+}
+
+/* --- HEADER --- */
+.header { 
+    display: flex; justify-content: space-between; alignItems: center; 
+    padding: 15px 30px; background-color: white; border-bottom: 1px solid #ddd; 
+}
+.header-left { display: flex; flexDirection: column; }
+.logo-text { font-size: 20px; font-weight: bold; color: #2e8b57; margin: 0; }
+.greeting-text { font-size: 14px; color: #777; margin: 2px 0 0 0; }
+.exit-btn { 
+    background-color: #e74c3c; color: white; border: none; padding: 8px 15px; 
+    border-radius: 5px; cursor: pointer; font-size: 14px; font-weight: 600; 
+}
+.exit-btn svg { margin-right: 5px; }
+
+/* --- KONTEN UTAMA --- */
+.main-content-selection { 
+    display: flex; flex-direction: column; justify-content: center; 
+    align-items: center; padding: 30px; gap: 30px; 
+}
+
+/* KOTAK JENJANG (DIPERBESAR) */
+.selection-box { 
+    background-color: white; padding: 40px 60px; border-radius: 5px; 
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); width: 1000px; 
+    max-width: 95%; text-align: center; 
+}
+.selection-title { font-size: 24px; font-weight: bold; margin: 0 0 5px 0; color: #333; }
+.selection-subtitle { font-size: 14px; color: #777; margin-bottom: 30px; }
+
+/* --- TOMBOL JENJANG --- */
+.class-buttons-container { display: flex; justifyContent: center; gap: 20px; margin-top: 20px; }
+.class-btn { 
+    padding: 15px 30px; border-radius: 5px; cursor: pointer; font-size: 16px; 
+    font-weight: 600; min-width: 120px; transition: all 0.2s; 
+    background-color: #f0f0f0; color: #555; border: 1px solid #ccc;
+}
+.class-btn.active { 
+    background-color: #2e8b57; color: white; border-color: #2e8b57; 
+}
+
+/* --- DETAIL KELAS --- */
+.detail-section { width: 1000px; max-width: 90%; text-align: center; padding-top: 10px; }
+.detail-title { font-size: 20px; font-weight: bold; margin: 20px 0 20px 0; }
+.class-detail-container { 
+    display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; 
+}
+.class-detail-card {
+    background-color: white; padding: 25px; width: 180px; height: 100px; 
+    border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); display: flex; 
+    justify-content: center; align-items: center; cursor: pointer; 
+}
+.card-title { font-size: 18px; font-weight: 600; color: #333; }

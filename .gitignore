@@ -1,0 +1,12 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Env
+.env
+
+# Database (optional tapi disarankan)
+backend/database.sqlite
+
+# OS
+.DS_Store

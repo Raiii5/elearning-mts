@@ -1,0 +1,122 @@
+/* Gaya untuk halaman utama */
+.subject-selection-page {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background-color: #e6e6e6; /* Background abu-abu muda */
+    color: #333;
+    padding-bottom: 30px;
+}
+
+/* Header harus konsisten */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo-text {
+    font-size: 20px;
+    font-weight: bold;
+    color: #2e8b57; /* Hijau Tua */
+    margin: 0;
+}
+
+.greeting-text {
+    font-size: 14px;
+    color: #777;
+    margin: 2px 0 0 0;
+}
+
+.exit-btn {
+    background-color: #e74c3c; /* Merah */
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.exit-btn svg {
+    margin-right: 5px;
+}
+
+/* Konten Utama (Box) */
+.subject-main-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 80%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.subject-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+}
+
+.back-btn {
+    background: none;
+    border: none;
+    color: #555;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.back-btn:hover {
+    background-color: #f0f0f0;
+}
+
+.content-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+}
+
+/* Styling untuk daftar mata pelajaran (jika nanti diimplementasikan) */
+.subject-list-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.subject-card {
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 6px;
+    border-left: 5px solid #2e8b57; /* Garis hijau sebagai penekanan */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+    cursor: pointer;
+}
+
+.subject-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.subject-card h3 {
+    margin-top: 0;
+    font-size: 18px;
+    color: #2e8b57;
+}
+
+.subject-card p {
+    font-size: 14px;
+    color: #666;
+}
