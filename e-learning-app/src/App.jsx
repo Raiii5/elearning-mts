@@ -5,7 +5,6 @@ import {
   faArrowLeft,
   faSpinner,
 } from "@fortawesome/free-solid-svg-icons";
-// Import Icon Lucide untuk halaman Task List baru
 import { LogOut, Users, FileEdit, Trash2, Plus } from "lucide-react";
 import AdminDashboard from "./AdminDashboard";
 import StudentDashboard from "./StudentDashboard";
@@ -67,31 +66,29 @@ function LoginForm({ onLoginSuccess }) {
   const [loading, setLoading] = useState(false);
 
   const handleSubmit = async (event) => {
-    event.preventDefault(); // cegah reload
+    event.preventDefault();
     setLoading(true);
 
     try {
-      const response = await fetch("http://localhost:3000/api/auth/login", {
+      const response = await fetch(`${import.meta.env.VITE_API_URL}/api/auth/login`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
-          username: idGuru,     // sesuai backend
-          password: kataSandi,  // sesuai backend
+          username: idGuru,     
+          password: kataSandi,  
         }),
       });
 
       const data = await response.json();
 
-      // ❌ LOGIN GAGAL
       if (!response.ok || !data.success) {
         alert(data.message || "Login gagal. Periksa ID dan Kata Sandi.");
         return;
       }
 
-      // ✅ LOGIN BERHASIL → baru boleh masuk aplikasi
-      // kalau mau pakai data.user (nama_lengkap, role, dll) tinggal diteruskan:
+
       onLoginSuccess(data.user);
     } catch (error) {
       console.error("Error saat login:", error);
@@ -167,7 +164,7 @@ function LoginForm({ onLoginSuccess }) {
             margin: "0 0 5px 0",
           }}
         >
-          Guru Cerdas E-Learning
+          Cerdas E - Learning
         </h1>
         <p
           className="tagline"
